@@ -1,0 +1,27 @@
+#Exercises 2-4
+#ESPIRITU
+
+#Exercise 2 (Program 1: My Class Favorites Dictionary)
+
+class_favorites = {"Ae-shin":"AdTech", "Austin":"Math 2", "Tygre":"Social Science"}
+
+#adding new classmate
+name_add = input("Enter a name to add: ")
+subject_add = input(f"Enter favorite subject of {name_add}: ")
+class_favorites[name_add] = subject_add
+print(f"{name_add} was added.")
+
+#updating a subject
+name_update = input("Enter a name to update: ").title()
+subject_update = input(f"Enter {name_update}'s new favorite subject: ").title()
+class_favorites[name_update] = subject_update
+print(f"{name_update}'s favorite subject was updated to {subject_update}")
+
+#removing a classmate
+name_remove = input("Enter a name to remove: ").title()
+class_favorites.pop(name_remove)
+print(f"{name_remove} was removed from the list.")
+
+#output
+print("Class Favorite Subjects: ", class_favorites)
+
